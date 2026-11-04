@@ -3,8 +3,8 @@
 # SME Insights Theme
 
 **Author:** Remon Romany  
-**Portfolio:** [https://prortec.com/remon-romany](https://prortec.com/remon-romany)  
-**Live Demo:** [https://sme-insight.prortec.com](https://sme-insight.prortec.com)  
+**Portfolio:** [https://remonromany.com/](https://remonromany.com/)  
+**Live Demo:** [https://demo.remonromany.com](https://demo.remonromany.com)  
 **Version:** 1.0.0  
 **License:** GPL v2 or later
 

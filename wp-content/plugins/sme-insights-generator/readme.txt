@@ -2,7 +2,7 @@
 
 Contributors: remon-romany
 
-Donate link: https://prortec.com/remon-romany/
+Donate link: https://remonromany.com/
 
 Tags: wordpress, generator, content, news, business, openai, gemini, claude, ai, seo, automation
 

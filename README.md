@@ -16,7 +16,7 @@ This repository contains the **full project ecosystem**, including the custom-de
 ---
 
 ## 🌐 Live Demo
-Experience the platform in action: **[https://sme-insight.prortec.com](https://sme.remonromany.com)**
+Experience the platform in action: **[https://demo.remonromany.com](https://sme.remonromany.com)**
 
 ---
 
@@ -94,7 +94,7 @@ For support or contribution inquiries, please contact the lead developer.
 
 **Lead Developer:** Remon Romany  
 📧 [remon.romany.dev@gmail.com](mailto:remon.romany.dev@gmail.com)  
-🌐 [Portfolio](https://prortec.com/remon-romany/)
+🌐 [Portfolio](https://remonromany.com/)
 
 ---
 *© 2025 SME Insights. All Rights Reserved.*

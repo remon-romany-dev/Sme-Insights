@@ -8,7 +8,7 @@
  * @package SME_Insights
  * @since 1.0.0
  * @author Remon Romany
- * @link https://prortec.com/remon-romany/
+ * @link https://remonromany.com/
  */
 
 if ( post_password_required() ) {

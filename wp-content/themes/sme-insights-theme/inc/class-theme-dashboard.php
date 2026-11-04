@@ -6,7 +6,7 @@
  * @package SME_Insights
  * @since 1.0.0
  * @author Remon Romany
- * @link https://prortec.com/remon-romany/
+ * @link https://remonromany.com/
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -678,11 +678,11 @@ class SME_Theme_Dashboard {
 			<div style="background: #f0f6fc; padding: 20px; border-top: 2px solid #2271b1; margin-top: 30px; border-radius: 4px; text-align: center;">
 				<p style="margin: 0; font-size: 14px; color: #50575e;">
 					<strong>Theme developed by:</strong> 
-					<a href="https://prortec.com/remon-romany/" target="_blank" rel="noopener noreferrer" style="color: #2271b1; text-decoration: none; font-weight: 600;">Remon Romany</a> 
+					<a href="https://remonromany.com/" target="_blank" rel="noopener noreferrer" style="color: #2271b1; text-decoration: none; font-weight: 600;">Remon Romany</a> 
 					| Senior Strategic Web Developer
 				</p>
 				<p style="margin: 10px 0 0; font-size: 12px; color: #646970;">
-					Portfolio: <a href="https://prortec.com/remon-romany/" target="_blank" rel="noopener noreferrer" style="color: #2271b1;">https://prortec.com/remon-romany/</a>
+					Portfolio: <a href="https://remonromany.com/" target="_blank" rel="noopener noreferrer" style="color: #2271b1;">https://remonromany.com/</a>
 				</p>
 			</div>
 		</div>

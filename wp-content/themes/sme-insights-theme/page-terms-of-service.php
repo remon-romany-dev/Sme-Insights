@@ -6,7 +6,7 @@
  * @package SME_Insights
  * @since 1.0.0
  * @author Remon Romany
- * @link https://prortec.com/remon-romany/
+ * @link https://remonromany.com/
  */
 
 get_header();

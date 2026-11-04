@@ -5,7 +5,7 @@
  * @package SME_Insights
  * @since 1.0.0
  * @author Remon Romany
- * @link https://prortec.com/remon-romany/
+ * @link https://remonromany.com/
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -229,7 +229,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					</p>
 					<p style="margin-top: 10px; font-size: 0.875rem; color: rgba(255, 255, 255, 0.7);">
 						<?php echo esc_html__( 'Theme developed by', 'sme-insights' ); ?> 
-						<a href="https://prortec.com/remon-romany/" target="_blank" rel="noopener noreferrer" style="color: rgba(255, 255, 255, 0.9); text-decoration: underline;">Remon Romany</a>
+						<a href="https://remonromany.com/" target="_blank" rel="noopener noreferrer" style="color: rgba(255, 255, 255, 0.9); text-decoration: underline;">Remon Romany</a>
 					</p>
 				</div>
 			</div>

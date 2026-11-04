@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: SME Insights Generator
- * Plugin URI: https://prortec.com/remon-romany/
+ * Plugin URI: https://remonromany.com/
  * Description: A professional WordPress plugin to automatically generate and publish high-quality business content via a scheduled cron job. Supports integration with OpenAI and Google Gemini APIs.
  * Version: 1.0.0
  * Author: REMON ROMANY
- * Author URI:  https://prortec.com/remon-romany/
+ * Author URI:  https://remonromany.com/
  * License: GPL2
  * Text Domain: sme-insights-generator
  */

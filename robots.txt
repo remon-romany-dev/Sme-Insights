@@ -8,5 +8,5 @@ Disallow: /wp-content/uploads/
 Disallow: /?s=
 Disallow: /search/
 
-Sitemap: https://sme-insights.prortec.com/sitemap.xml
+Sitemap: https://demo.remonromany.com/sitemap.xml
 
